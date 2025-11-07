@@ -8,11 +8,6 @@ import { deleteEmployeeAPI, getEmployeeAPI } from '../Sevices/allAPI'
 
 
 function ViewCard() {
-  
-
-
- 
-
   // delete employee
   
   return (
